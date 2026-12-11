@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="用一条示意曲线读懂涨潮、平潮和落潮。">
+  <link rel="icon" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAAQklEQVR4nO3SIQoAIBREQbPJ7tG9mnfRJmZB5MuEl3fCplzqeFkCAAAIC2h9rAAA/gbsQycBxP8AAADA7QAAAJ4DJvSrlGPZaIBCAAAAAElFTkSuQmCC">
+  <title>潮汐声场</title>
+  <link rel="stylesheet" href="site.css">
+  <link rel="stylesheet" href="tide.css?v=touch1">
+  <link rel="stylesheet" href="assets/optical-field.css">
+  <link rel="stylesheet" href="assets/card-light.css">
+  <script defer src="assets/optical-field-touch.v1.js"></script>
+  <script defer src="assets/card-light.js"></script>
+  <script defer src="theme.js?v=touch1"></script>
+</head>
+<body class="fx-scope">
+  <a class="skip-link" href="#main">跳到正文</a>
+  <div class="fx-field" data-motion-field data-mode="static" aria-hidden="true"></div>
+  <header class="site-header">
+    <div class="wrap header-layout">
+      <a class="wordmark" href="#top">潮汐声场</a>
+      <nav aria-label="站点导航"><a href="#overview">内容</a></nav>
+      <button class="button motion-control" type="button" data-motion-toggle aria-pressed="false" disabled>静态模式</button>
+    </div>
+  </header>
+  <main id="main">
+    <section class="wrap hero" data-touch-flow id="top" aria-labelledby="page-title">
+      <div class="hero-copy">
+        <p class="kicker">Tidal Field</p>
+        <h1 id="page-title">海在一天里<br>如何呼吸</h1>
+        <p>沿着一条潮汐曲线，观察海水从上涨、停顿到退去的过程。</p>
+        <a class="button primary" href="#overview">读懂潮汐</a>
+        <p class="touch-hint">在首屏横向划动，看光流跟随手指。</p>
+      </div>
+      <aside class="hero-aside surface tide-chart" aria-label="潮位曲线示意" data-card-light>
+        <h2>一个潮汐周期</h2><div class="chart-bars" role="img" aria-label="潮位从低位逐渐上升，到达峰值后下降"><i style="--height:14%"></i><i style="--height:20%"></i><i style="--height:29%"></i><i style="--height:39%"></i><i style="--height:53%"></i><i style="--height:67%"></i><i style="--height:80%"></i><i style="--height:91%"></i><i style="--height:100%"></i><i style="--height:94%"></i><i style="--height:83%"></i><i style="--height:69%"></i><i style="--height:54%"></i><i style="--height:39%"></i><i style="--height:28%"></i><i style="--height:20%"></i><i style="--height:16%"></i></div><div class="chart-axis" aria-hidden="true"><span>低位</span><span>高潮</span><span>回落</span></div><p class="chart-note">潮位变化示意。实际海况以当地潮汐表为准。</p>
+      </aside>
+    </section>
+    <section class="wrap section" id="overview" aria-labelledby="content-title">
+      <h2 id="content-title">海面变化的三个阶段</h2>
+      <div class="card-grid">
+        <article class="surface card" data-card-light><p class="phase">01 / 上升</p><h3>涨潮</h3><p>潮位从低位升高，海水逐渐覆盖潮间带。</p></article>
+        <article class="surface card" data-card-light><p class="phase">02 / 转折</p><h3>高潮</h3><p>潮位到达一个周期的高点。潮位转折和水流转向的时刻因地点而异。</p></article>
+        <article class="surface card" data-card-light><p class="phase">03 / 回落</p><h3>落潮</h3><p>潮位回落，先前被水覆盖的滩面逐渐露出。</p></article>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer"><div class="wrap"><a href="#top">返回页首</a></div></footer>
+</body>
+</html>

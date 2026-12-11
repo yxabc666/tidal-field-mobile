@@ -1,0 +1,11 @@
+
+[data-card-light] { position:relative; isolation:isolate; }
+[data-card-light]::after {
+  position:absolute; z-index:0; inset:0; border-radius:inherit; pointer-events:none;
+  opacity:var(--shine,0); content:"";
+  background:radial-gradient(ellipse var(--card-light-radius,215px) 112px at var(--card-x,50%) var(--card-y,50%),
+    color-mix(in srgb,var(--card-light-color,#52e0ff) 24%,transparent),transparent 100%);
+  transition:opacity .20s ease-out;
+}
+[data-card-light] > * { position:relative; z-index:1; }
+@media (prefers-reduced-motion:reduce) { [data-card-light]::after { transition:none; } }
